@@ -1,0 +1,1930 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Rohaan Hasan | Beyond The Limits</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+background:#02040a;
+color:white;
+font-family:Arial,sans-serif;
+overflow-x:hidden;
+}
+
+a{
+text-decoration:none;
+color:white;
+}
+
+::selection{
+background:#91d6ff;
+color:black;
+}
+
+::-webkit-scrollbar{
+width:6px;
+}
+
+::-webkit-scrollbar-track{
+background:#030711;
+}
+
+::-webkit-scrollbar-thumb{
+background:#a5dfff;
+border-radius:10px;
+}
+
+/* ==================================
+   FULL SCREEN LIVE BACKGROUND
+================================== */
+
+.background{
+position:fixed;
+inset:0;
+width:100%;
+height:100%;
+overflow:hidden;
+pointer-events:none;
+z-index:0;
+background:radial-gradient(
+ellipse at center,
+#152b45,
+#050d1b 55%,
+#010207 100%
+);
+}
+
+/* MOVING ENERGY CLOUDS */
+
+.background::before{
+content:"";
+position:absolute;
+inset:-45%;
+background:
+radial-gradient(ellipse at 30% 40%,
+#95d9ff55,transparent 28%),
+radial-gradient(ellipse at 75% 60%,
+#326eff55,transparent 35%),
+radial-gradient(ellipse at 50% 80%,
+#ffffff33,transparent 25%);
+filter:blur(35px);
+animation:liveBackground 16s linear infinite;
+}
+
+@keyframes liveBackground{
+
+0%{
+transform:translate(-8%,-5%) rotate(0deg);
+}
+
+25%{
+transform:translate(10%,8%) rotate(90deg);
+}
+
+50%{
+transform:translate(-5%,10%) rotate(180deg);
+}
+
+75%{
+transform:translate(8%,-8%) rotate(270deg);
+}
+
+100%{
+transform:translate(-8%,-5%) rotate(360deg);
+}
+
+}
+
+/* MOVING ENERGY WAVES */
+
+.energy-wave{
+position:absolute;
+width:160%;
+height:80%;
+left:-30%;
+bottom:-25%;
+border-radius:45%;
+background:radial-gradient(
+ellipse,
+#c9ecff55,
+#397aff33,
+transparent 70%
+);
+filter:blur(35px);
+animation:waveMove 7s ease-in-out infinite;
+}
+
+.wave2{
+animation-delay:-2s;
+animation-duration:10s;
+opacity:.8;
+}
+
+.wave3{
+animation-delay:-4s;
+animation-duration:13s;
+opacity:.6;
+}
+
+@keyframes waveMove{
+
+0%,100%{
+transform:translateY(15%) rotate(-15deg);
+}
+
+50%{
+transform:translateY(-90%) rotate(18deg);
+}
+
+}
+
+/* FLOATING PARTICLES */
+
+.particles{
+position:absolute;
+inset:0;
+background-image:
+radial-gradient(2px 2px at 20px 30px,
+white,transparent),
+radial-gradient(3px 3px at 90px 120px,
+#8bd5ff,transparent),
+radial-gradient(2px 2px at 160px 80px,
+white,transparent),
+radial-gradient(3px 3px at 190px 180px,
+#bdeaff,transparent);
+background-size:220px 220px;
+animation:particleMove 12s linear infinite;
+opacity:.8;
+}
+
+.particles.second{
+background-size:330px 330px;
+animation:particleMove2 18s linear infinite;
+opacity:.5;
+}
+
+@keyframes particleMove{
+from{
+background-position:0 0;
+}
+to{
+background-position:220px -880px;
+}
+}
+
+@keyframes particleMove2{
+from{
+background-position:0 0;
+}
+to{
+background-position:-330px -990px;
+}
+}
+
+/* RISING POWER LINES */
+
+.speed-line{
+position:absolute;
+bottom:-40vh;
+width:2px;
+height:23vh;
+background:linear-gradient(
+transparent,
+#d8f5ff,
+transparent
+);
+box-shadow:0 0 12px #86cdff;
+animation:flyUp 3.5s linear infinite;
+opacity:.6;
+}
+
+@keyframes flyUp{
+
+0%{
+transform:translateY(0) skewX(-8deg);
+opacity:0;
+}
+
+30%{
+opacity:.7;
+}
+
+100%{
+transform:translateY(-160vh) skewX(-8deg);
+opacity:0;
+}
+
+}
+
+/* LIGHTNING */
+
+.lightning{
+position:absolute;
+width:100%;
+height:100%;
+inset:0;
+}
+
+.bolt{
+fill:none;
+stroke:#cceeff;
+stroke-width:1.4;
+stroke-linecap:round;
+stroke-linejoin:round;
+filter:drop-shadow(0 0 7px #7ccfff);
+stroke-dasharray:1500;
+stroke-dashoffset:1500;
+animation:lightningMove 6s ease-in-out infinite;
+}
+
+.bolt2{
+animation-delay:-3s;
+}
+
+.bolt3{
+animation-delay:-1.5s;
+stroke-width:.8;
+}
+
+@keyframes lightningMove{
+
+0%,15%{
+stroke-dashoffset:1500;
+opacity:0;
+}
+
+35%{
+stroke-dashoffset:0;
+opacity:.65;
+}
+
+50%{
+opacity:.3;
+}
+
+70%,100%{
+stroke-dashoffset:0;
+opacity:0;
+}
+
+}
+
+/* ANIMATED ENERGY ORBS */
+
+.orb{
+position:absolute;
+width:250px;
+height:250px;
+border-radius:50%;
+background:#67baff25;
+filter:blur(45px);
+animation:orbMove 12s ease-in-out infinite;
+}
+
+.orb1{
+left:5%;
+top:15%;
+}
+
+.orb2{
+right:5%;
+bottom:10%;
+animation-delay:-5s;
+background:#ffffff20;
+}
+
+@keyframes orbMove{
+0%,100%{
+transform:translate(0,0) scale(1);
+}
+50%{
+transform:translate(70px,-80px) scale(1.6);
+}
+}
+
+/* DARK OVERLAY */
+
+.overlay{
+position:absolute;
+inset:0;
+background:linear-gradient(
+180deg,
+#00000025,
+#00000030,
+#00000055
+);
+}
+
+/* ==================================
+   NAVIGATION
+================================== */
+
+nav{
+position:sticky;
+top:0;
+z-index:10;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:20px 8%;
+background:#020712a8;
+backdrop-filter:blur(18px);
+border-bottom:1px solid #ffffff20;
+}
+
+.logo{
+font-size:35px;
+font-weight:900;
+letter-spacing:-2px;
+color:#e7f6ff;
+text-shadow:0 0 20px #8fd5ff;
+}
+
+.links{
+display:flex;
+gap:30px;
+}
+
+.links a{
+font-size:14px;
+color:#d3e5f7;
+position:relative;
+transition:.3s;
+}
+
+.links a:hover{
+color:white;
+text-shadow:0 0 15px white;
+}
+
+.links a::after{
+content:"";
+position:absolute;
+bottom:-6px;
+left:0;
+width:0;
+height:2px;
+background:#a8e2ff;
+transition:.4s;
+}
+
+.links a:hover::after{
+width:100%;
+}
+
+/* ==================================
+   HERO SECTION
+================================== */
+
+.hero{
+position:relative;
+z-index:1;
+min-height:95vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:90px 20px;
+}
+
+.power{
+font-size:12px;
+letter-spacing:6px;
+color:#bdeaff;
+text-shadow:0 0 15px #81c9ff;
+margin-bottom:55px;
+text-transform:uppercase;
+}
+
+.profile-container{
+position:relative;
+width:280px;
+height:280px;
+display:flex;
+align-items:center;
+justify-content:center;
+margin-bottom:45px;
+}
+
+/* POWER AURA */
+
+.aura{
+position:absolute;
+width:115%;
+height:115%;
+border-radius:50%;
+background:radial-gradient(
+circle,
+#ffffff,
+#8dd6ff 25%,
+#368ae0 45%,
+transparent 70%
+);
+filter:blur(30px);
+animation:auraPower 3s ease-in-out infinite;
+}
+
+@keyframes auraPower{
+
+0%,100%{
+transform:scale(.95);
+opacity:.45;
+}
+
+50%{
+transform:scale(1.25);
+opacity:.9;
+}
+
+}
+
+/* ENERGY FLAMES */
+
+.energy{
+position:absolute;
+width:240px;
+height:240px;
+background:linear-gradient(
+135deg,
+white,
+#6cbaff,
+transparent,
+#ffffff
+);
+border-radius:45% 55% 40% 60%;
+animation:energyRotate 5s linear infinite;
+box-shadow:
+0 0 30px #b5e4ff,
+0 0 60px #64a9e9;
+}
+
+.energy-two{
+width:250px;
+height:250px;
+opacity:.5;
+animation-direction:reverse;
+animation-duration:8s;
+}
+
+@keyframes energyRotate{
+
+0%{
+transform:rotate(0);
+border-radius:45% 55% 40% 60%;
+}
+
+50%{
+border-radius:65% 35% 55% 45%;
+}
+
+100%{
+transform:rotate(360deg);
+border-radius:45% 55% 40% 60%;
+}
+
+}
+
+/* ROTATING RINGS */
+
+.ring{
+position:absolute;
+width:280px;
+height:280px;
+border:1px dashed #b1e4ff;
+border-radius:50%;
+animation:rotate 16s linear infinite;
+}
+
+.ring2{
+width:310px;
+height:310px;
+border:1px solid #a6dfff40;
+animation-direction:reverse;
+animation-duration:22s;
+}
+
+.ring::before{
+content:"";
+position:absolute;
+top:10%;
+left:17%;
+width:11px;
+height:11px;
+background:white;
+border-radius:50%;
+box-shadow:
+0 0 15px white,
+0 0 30px #7dccff;
+}
+
+.ring::after{
+content:"";
+position:absolute;
+bottom:10%;
+right:17%;
+width:9px;
+height:9px;
+background:white;
+border-radius:50%;
+box-shadow:0 0 18px white;
+}
+
+@keyframes rotate{
+to{
+transform:rotate(360deg);
+}
+}
+
+/* PROFILE LOGO */
+
+.profile{
+position:relative;
+z-index:2;
+width:220px;
+height:220px;
+border-radius:50%;
+background:
+radial-gradient(circle,#203b59,#050a13 75%);
+border:3px solid #d8f3ff;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:82px;
+font-weight:900;
+letter-spacing:-8px;
+color:white;
+text-shadow:
+0 0 10px white,
+0 0 25px #93d8ff,
+0 0 45px #3eafff;
+overflow:hidden;
+transition:.5s;
+}
+
+.profile:hover{
+transform:scale(1.08);
+box-shadow:0 0 60px #b6ebff;
+}
+
+.profile img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* ANIMATED NAME */
+
+.hero h1{
+font-size:clamp(43px,8vw,105px);
+font-weight:900;
+letter-spacing:-3px;
+text-transform:uppercase;
+background:linear-gradient(
+100deg,
+#8598b0,
+#ffffff,
+#b6ddff,
+#ffffff,
+#8494a6
+);
+background-size:300%;
+-webkit-background-clip:text;
+background-clip:text;
+color:transparent;
+animation:shine 5s linear infinite;
+margin-bottom:18px;
+}
+
+@keyframes shine{
+to{
+background-position:300% center;
+}
+}
+
+.subtitle{
+color:#c5e7ff;
+font-size:clamp(14px,2vw,22px);
+letter-spacing:3px;
+font-weight:400;
+margin-bottom:22px;
+}
+
+.hero p{
+max-width:650px;
+color:#d3e0ee;
+font-size:16px;
+line-height:1.9;
+}
+
+/* BUTTONS */
+
+.buttons{
+display:flex;
+justify-content:center;
+gap:18px;
+flex-wrap:wrap;
+margin-top:35px;
+}
+
+.btn{
+position:relative;
+overflow:hidden;
+padding:16px 32px;
+border:1px solid #a8dfff;
+border-radius:8px;
+font-size:14px;
+font-weight:bold;
+transition:.4s;
+}
+
+.primary{
+background:linear-gradient(
+120deg,#ffffff,#a7d6ff
+);
+color:#030913;
+box-shadow:0 0 25px #87c9ff40;
+}
+
+.secondary{
+background:#ffffff08;
+color:#e6f4ff;
+backdrop-filter:blur(12px);
+}
+
+.btn:hover{
+transform:translateY(-7px);
+box-shadow:
+0 0 15px #88caff,
+0 0 40px #88caff55;
+}
+
+.btn::before{
+content:"";
+position:absolute;
+top:0;
+left:-100%;
+width:50%;
+height:100%;
+background:#ffffff55;
+transform:skewX(-25deg);
+transition:.5s;
+}
+
+.btn:hover::before{
+left:150%;
+}
+
+.scroll{
+margin-top:65px;
+font-size:12px;
+letter-spacing:4px;
+color:#b4dbff;
+animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(12px);
+}
+}
+
+/* ==================================
+   MAIN SECTIONS
+================================== */
+
+section{
+position:relative;
+z-index:1;
+padding:100px 8%;
+text-align:center;
+scroll-margin-top:65px;
+}
+
+.title{
+font-size:clamp(32px,5vw,55px);
+font-weight:800;
+letter-spacing:-1px;
+margin-bottom:15px;
+}
+
+.title span{
+color:#b2deff;
+text-shadow:0 0 25px #7fc4ff55;
+}
+
+.line{
+width:90px;
+height:2px;
+background:#caebff;
+box-shadow:0 0 18px #8fcfff;
+margin:18px auto 45px;
+}
+
+/* ABOUT ME */
+
+.about-box{
+max-width:900px;
+margin:auto;
+background:rgba(9,20,36,.72);
+border:1px solid #a2dfff35;
+border-radius:24px;
+padding:45px;
+backdrop-filter:blur(18px);
+box-shadow:0 15px 60px #0006;
+}
+
+.about-box p{
+color:#d3e2f2;
+font-size:17px;
+line-height:2;
+margin-bottom:20px;
+}
+
+.highlight{
+color:#bce8ff;
+font-weight:bold;
+}
+
+/* SKILL CARDS */
+
+.cards{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(225px,1fr));
+gap:25px;
+max-width:1200px;
+margin:auto;
+}
+
+.card{
+position:relative;
+background:linear-gradient(
+135deg,
+rgba(25,44,67,.80),
+rgba(7,14,24,.85)
+);
+backdrop-filter:blur(15px);
+border:1px solid #95d6ff35;
+border-radius:20px;
+padding:40px 25px;
+transition:.45s;
+overflow:hidden;
+}
+
+.card::before{
+content:"";
+position:absolute;
+top:0;
+left:-120%;
+width:65%;
+height:100%;
+background:linear-gradient(
+90deg,
+transparent,
+#ffffff20,
+transparent
+);
+transform:skewX(-20deg);
+transition:.7s;
+}
+
+.card:hover::before{
+left:150%;
+}
+
+.card:hover{
+transform:translateY(-12px);
+border-color:#a9dfff;
+box-shadow:0 0 35px #72baff35;
+}
+
+.icon{
+font-size:45px;
+margin-bottom:22px;
+transition:.4s;
+}
+
+.card:hover .icon{
+transform:scale(1.2) rotate(-8deg);
+}
+
+.card h3{
+font-size:21px;
+color:#e3f3ff;
+margin-bottom:15px;
+}
+
+.card p{
+color:#bbcede;
+font-size:15px;
+line-height:1.8;
+}
+
+/* PROJECTS */
+
+.project-label{
+display:inline-block;
+padding:7px 13px;
+background:#a5dfff15;
+border:1px solid #a5dfff40;
+border-radius:20px;
+color:#a8deff;
+font-size:11px;
+margin-top:20px;
+letter-spacing:1px;
+}
+
+/* MY VISION */
+
+.vision{
+max-width:900px;
+margin:auto;
+padding:60px 30px;
+border-radius:25px;
+background:linear-gradient(
+130deg,#172b43ac,#080e17ba
+);
+border:1px solid #a2dfff40;
+backdrop-filter:blur(18px);
+box-shadow:0 0 50px #6fbaff15;
+}
+
+.vision h3{
+font-size:clamp(25px,4vw,42px);
+line-height:1.5;
+margin-bottom:20px;
+color:#e0f3ff;
+text-shadow:0 0 25px #7fc4ff55;
+}
+
+.vision p{
+color:#bdcee1;
+line-height:1.9;
+max-width:650px;
+margin:auto;
+}
+
+.signature{
+font-family:Georgia,serif;
+font-style:italic;
+font-size:28px;
+margin-top:30px;
+color:#b9e3ff;
+}
+
+/* CONTACT */
+
+.contact-text{
+color:#c2d6eb;
+margin-bottom:25px;
+line-height:1.8;
+font-size:17px;
+}
+
+footer{
+position:relative;
+z-index:1;
+text-align:center;
+padding:40px 20px;
+border-top:1px solid #ffffff20;
+background:#02050aba;
+color:#b3c9df;
+font-size:13px;
+}
+
+footer a{
+color:#a8deff;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width:750px){
+
+nav{
+padding:18px 15px;
+}
+
+.logo{
+font-size:28px;
+}
+
+.links{
+gap:12px;
+}
+
+.links a{
+font-size:11px;
+}
+
+.hero{
+padding:80px 16px;
+}
+
+.hero h1{
+letter-spacing:-2px;
+}
+
+.profile-container{
+width:230px;
+height:230px;
+}
+
+.profile{
+width:180px;
+height:180px;
+font-size:65px;
+}
+
+.energy{
+width:190px;
+height:190px;
+}
+
+.energy-two{
+width:205px;
+height:205px;
+}
+
+.ring{
+width:225px;
+height:225px;
+}
+
+.ring2{
+width:250px;
+height:250px;
+}
+
+.power{
+font-size:10px;
+letter-spacing:3px;
+}
+
+.subtitle{
+line-height:1.8;
+}
+
+section{
+padding:70px 6%;
+}
+
+.about-box{
+padding:25px;
+}
+
+.about-box p{
+font-size:15px;
+}
+
+.btn{
+padding:14px 22px;
+}
+
+.orb{
+width:160px;
+height:160px;
+}
+
+.background::before{
+filter:blur(20px);
+}
+
+}
+
+@media(max-width:400px){
+
+.links{
+gap:9px;
+}
+
+.links a{
+font-size:10px;
+}
+
+.hero h1{
+font-size:39px;
+}
+
+}
+
+/* ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce){
+
+*,*::before,*::after{
+animation:none!important;
+transition:none!important;
+scroll-behavior:auto!important;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- LIVE MOVING BACKGROUND -->
+
+<div class="background" aria-hidden="true">
+
+<div class="energy-wave"></div>
+
+<div class="energy-wave wave2"></div>
+
+<div class="energy-wave wave3"></div>
+
+<div class="particles"></div>
+
+<div class="particles second"></div>
+
+<div class="orb orb1"></div>
+
+<div class="orb orb2"></div>
+
+<!-- MOVING ENERGY STREAKS -->
+
+<div class="speed-line"
+style="left:3%;animation-delay:-1s;"></div>
+
+<div class="speed-line"
+style="left:9%;animation-delay:-2s;"></div>
+
+<div class="speed-line"
+style="left:15%;animation-delay:-.5s;"></div>
+
+<div class="speed-line"
+style="left:22%;animation-delay:-2.6s;"></div>
+
+<div class="speed-line"
+style="left:29%;animation-delay:-1.7s;"></div>
+
+<div class="speed-line"
+style="left:37%;animation-delay:-.8s;"></div>
+
+<div class="speed-line"
+style="left:43%;animation-delay:-2.2s;"></div>
+
+<div class="speed-line"
+style="left:50%;animation-delay:-1.4s;"></div>
+
+<div class="speed-line"
+style="left:58%;animation-delay:-.3s;"></div>
+
+<div class="speed-line"
+style="left:65%;animation-delay:-2.8s;"></div>
+
+<div class="speed-line"
+style="left:73%;animation-delay:-1.2s;"></div>
+
+<div class="speed-line"
+style="left:81%;animation-delay:-2.4s;"></div>
+
+<div class="speed-line"
+style="left:89%;animation-delay:-.7s;"></div>
+
+<div class="speed-line"
+style="left:96%;animation-delay:-3s;"></div>
+
+<!-- SILVER LIGHTNING -->
+
+<svg class="lightning"
+viewBox="0 0 1000 800"
+preserveAspectRatio="none">
+
+<path class="bolt"
+d="M100 0
+L180 100
+L130 180
+L220 260
+L170 350
+L280 450
+L210 520
+L320 650
+L270 800"/>
+
+<path class="bolt bolt2"
+d="M850 0
+L780 100
+L860 190
+L760 280
+L830 370
+L710 460
+L790 540
+L680 640
+L740 800"/>
+
+<path class="bolt bolt3"
+d="M40 100
+L100 220
+L60 300
+L180 440
+L100 550
+L160 800"/>
+
+</svg>
+
+<div class="overlay"></div>
+
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+<a href="#home" class="logo">RH.</a>
+
+<div class="links">
+
+<a href="#home">Home</a>
+
+<a href="#about">About</a>
+
+<a href="#skills">Skills</a>
+
+<a href="#projects">Projects</a>
+
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+<!-- HOME SECTION -->
+
+<div class="hero" id="home">
+
+<div class="power">
+? BEYOND THE LIMITS ?
+</div>
+
+<div class="profile-container">
+
+<div class="aura"></div>
+
+<div class="energy"></div>
+
+<div class="energy energy-two"></div>
+
+<div class="ring"></div>
+
+<div class="ring ring2"></div>
+
+<div class="profile">
+RH
+</div>
+
+</div>
+
+<h1>ROHAAN HASAN</h1>
+
+<h2 class="subtitle">
+WEB DESIGNER • AI ENTHUSIAST
+</h2>
+
+<p>
+A Commerce student with big dreams,
+a creative mindset and a passion for
+technology. Building my future through
+design, artificial intelligence and
+entrepreneurship.
+</p>
+
+<div class="buttons">
+
+<a href="#about" class="btn primary">
+Explore My World
+</a>
+
+<a href="https://www.instagram.com/rohan___94x/"
+class="btn secondary"
+target="_blank"
+rel="noopener noreferrer">
+Instagram ?
+</a>
+
+</div>
+
+<a href="#about" class="scroll">
+SCROLL DOWN ?
+</a>
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+<h2 class="title">
+ABOUT <span>ME</span>
+</h2>
+
+<div class="line"></div>
+
+<div class="about-box">
+
+<p>
+Hello! I'm
+<span class="highlight">Rohaan Hasan</span>,
+a Class 11 Commerce student with a
+passion for website designing,
+artificial intelligence and business.
+</p>
+
+<p>
+I enjoy creating modern digital
+experiences and exploring new AI tools
+that help me turn imagination into reality.
+</p>
+
+<p>
+When I'm not designing websites,
+you'll find me playing cricket,
+learning new things and working
+towards my dreams.
+</p>
+
+<p>
+My ultimate ambition is to become
+a successful
+<span class="highlight">businessman</span>
+and build my own brand.
+</p>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2 class="title">
+MY <span>SKILLS</span>
+</h2>
+
+<div class="line"></div>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">??</div>
+
+<h3>Website Designing</h3>
+
+<p>
+Creating modern, responsive and
+visually appealing websites with
+creative layouts and interactive effects.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">??</div>
+
+<h3>Artificial Intelligence</h3>
+
+<p>
+Exploring AI tools, creative prompting
+and smart solutions to improve
+productivity and creativity.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">??</div>
+
+<h3>Business & Commerce</h3>
+
+<p>
+Learning business fundamentals,
+commerce and entrepreneurship
+to build a successful future.
+</p>
+
+</div>
+
+<div class="card">
+
+<div class="icon">??</div>
+
+<h3>Cricket</h3>
+
+<p>
+My favourite sport, teaching me
+discipline, teamwork, confidence
+and determination.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="title">
+MY <span>PROJECTS</span>
+</h2>
+
+<div class="line"></div>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="icon">?</div>
+
+<h3>Silver Portfolio</h3>
+
+<p>
+My personal animated portfolio
+featuring cinematic energy effects,
+responsive layouts and glass-style cards.
+</p>
+
+<span class="project-label">
+CURRENT PROJECT
+</span>
+
+</div>
+
+<div class="card">
+
+<div class="icon">??</div>
+
+<h3>Cricket Website</h3>
+
+<p>
+A future website concept featuring
+cricket news, player statistics
+and match information.
+</p>
+
+<span class="project-label">
+FUTURE CONCEPT
+</span>
+
+</div>
+
+<div class="card">
+
+<div class="icon">??</div>
+
+<h3>AI Tools Hub</h3>
+
+<p>
+A planned platform for discovering
+artificial intelligence tools for
+students and creative professionals.
+</p>
+
+<span class="project-label">
+FUTURE CONCEPT
+</span>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- VISION -->
+
+<section id="vision">
+
+<h2 class="title">
+MY <span>VISION</span>
+</h2>
+
+<div class="line"></div>
+
+<div class="vision">
+
+<h3>
+"Push Beyond Your Limits.<br>
+Create Your Own Future."
+</h3>
+
+<p>
+I believe every great achievement
+begins with a dream. My mission is
+to keep learning, keep improving and
+build something that makes a difference.
+</p>
+
+<div class="signature">
+— Rohaan Hasan
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">
+GET IN <span>TOUCH</span>
+</h2>
+
+<div class="line"></div>
+
+<p class="contact-text">
+Have a creative idea or a website project?
+<br><br>
+Let's connect and create something amazing.
+</p>
+
+<div class="buttons">
+
+<a href="mailto:mashahidhasan@gmail.com"
+class="btn primary">
+? Email Me
+</a>
+
+<a href="https://www.instagram.com/rohan___94x/"
+target="_blank"
+rel="noopener noreferrer"
+class="btn secondary">
+Instagram ?
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 ROHAAN HASAN</p>
+
+<br>
+
+<p>DESIGNED WITH PASSION & AMBITION</p>
+
+<br>
+
+<a href="#home">Back to Top ?</a>
+
+</footer>
+<style>
+
+#liveWallpaper{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+z-index:0;
+pointer-events:none;
+display:none;
+}
+
+#videoShade{
+position:fixed;
+inset:0;
+background:linear-gradient(
+rgba(0,0,0,.25),
+rgba(0,0,0,.45),
+rgba(0,0,0,.60)
+);
+z-index:0;
+pointer-events:none;
+display:none;
+}
+
+.wallpaper-controls{
+position:fixed;
+bottom:20px;
+right:20px;
+z-index:9999;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.wallpaper-btn{
+background:rgba(8,20,38,.85);
+color:white;
+border:1px solid #94dcff;
+padding:13px 18px;
+border-radius:12px;
+font-size:13px;
+cursor:pointer;
+backdrop-filter:blur(15px);
+box-shadow:0 0 20px #72caff55;
+transition:.3s;
+text-align:center;
+}
+
+.wallpaper-btn:hover{
+background:#bce7ff;
+color:black;
+transform:scale(1.05);
+}
+
+#videoUpload{
+display:none;
+}
+
+body.video-active .background{
+display:none;
+}
+
+body.video-active #liveWallpaper,
+body.video-active #videoShade{
+display:block;
+}
+
+nav,.hero,section,footer{
+position:relative;
+z-index:2;
+}
+
+nav{
+position:sticky;
+z-index:10;
+}
+
+</style>
+
+<video
+id="liveWallpaper"
+autoplay
+muted
+loop
+playsinline
+preload="auto">
+</video>
+
+<div id="videoShade"></div>
+
+<div class="wallpaper-controls">
+
+<label for="videoUpload" class="wallpaper-btn">
+?? Add Live Wallpaper
+</label>
+
+<input
+type="file"
+id="videoUpload"
+accept="video/mp4,video/webm,video/*">
+
+<button class="wallpaper-btn"
+id="playPause">
+? Play / Pause
+</button>
+
+<button class="wallpaper-btn"
+id="resetVideo">
+? Reset Background
+</button>
+
+</div>
+
+<script>
+
+const wallpaper =
+document.getElementById("liveWallpaper");
+
+const upload =
+document.getElementById("videoUpload");
+
+const playPause =
+document.getElementById("playPause");
+
+const resetVideo =
+document.getElementById("resetVideo");
+
+let wallpaperURL = null;
+
+upload.addEventListener("change", function(){
+
+const file = this.files[0];
+
+if(!file) return;
+
+if(wallpaperURL){
+URL.revokeObjectURL(wallpaperURL);
+}
+
+wallpaperURL = URL.createObjectURL(file);
+
+wallpaper.src = wallpaperURL;
+
+wallpaper.muted = true;
+
+wallpaper.loop = true;
+
+wallpaper.playsInline = true;
+
+wallpaper.onplaying = function(){
+
+document.body.classList.add("video-active");
+
+};
+
+wallpaper.play().catch(function(){
+
+alert("Press the Play button to start your wallpaper.");
+
+});
+
+});
+
+playPause.addEventListener("click", function(){
+
+if(!wallpaperURL){
+
+alert("Please select a video first.");
+
+return;
+
+}
+
+if(wallpaper.paused){
+
+wallpaper.play().catch(function(){
+
+alert("Please select a supported MP4 video.");
+
+});
+
+}else{
+
+wallpaper.pause();
+
+}
+
+});
+
+resetVideo.addEventListener("click", function(){
+
+wallpaper.pause();
+
+wallpaper.removeAttribute("src");
+
+wallpaper.load();
+
+document.body.classList.remove("video-active");
+
+if(wallpaperURL){
+
+URL.revokeObjectURL(wallpaperURL);
+
+wallpaperURL = null;
+
+}
+
+upload.value = "";
+
+});
+
+</script>
+</body><style>
+
+#liveWallpaper{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+z-index:0;
+pointer-events:none;
+display:none;
+}
+
+#videoShade{
+position:fixed;
+inset:0;
+background:linear-gradient(
+rgba(0,0,0,.25),
+rgba(0,0,0,.45),
+rgba(0,0,0,.60)
+);
+z-index:0;
+pointer-events:none;
+display:none;
+}
+
+.wallpaper-controls{
+position:fixed;
+bottom:20px;
+right:20px;
+z-index:9999;
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.wallpaper-btn{
+background:rgba(8,20,38,.85);
+color:white;
+border:1px solid #94dcff;
+padding:13px 18px;
+border-radius:12px;
+font-size:13px;
+cursor:pointer;
+backdrop-filter:blur(15px);
+box-shadow:0 0 20px #72caff55;
+transition:.3s;
+text-align:center;
+}
+
+.wallpaper-btn:hover{
+background:#bce7ff;
+color:black;
+transform:scale(1.05);
+}
+
+#videoUpload{
+display:none;
+}
+
+body.video-active .background{
+display:none;
+}
+
+body.video-active #liveWallpaper,
+body.video-active #videoShade{
+display:block;
+}
+
+nav,.hero,section,footer{
+position:relative;
+z-index:2;
+}
+
+nav{
+position:sticky;
+z-index:10;
+}
+
+</style>
+
+<video
+id="liveWallpaper"
+autoplay
+muted
+loop
+playsinline
+preload="auto">
+</video>
+
+<div id="videoShade"></div>
+
+<div class="wallpaper-controls">
+
+<label for="videoUpload" class="wallpaper-btn">
+?? Add Live Wallpaper
+</label>
+
+<input
+type="file"
+id="videoUpload"
+accept="video/mp4,video/webm,video/*">
+
+<button class="wallpaper-btn"
+id="playPause">
+? Play / Pause
+</button>
+
+<button class="wallpaper-btn"
+id="resetVideo">
+? Reset Background
+</button>
+
+</div>
+
+<script>
+
+const wallpaper =
+document.getElementById("liveWallpaper");
+
+const upload =
+document.getElementById("videoUpload");
+
+const playPause =
+document.getElementById("playPause");
+
+const resetVideo =
+document.getElementById("resetVideo");
+
+let wallpaperURL = null;
+
+upload.addEventListener("change", function(){
+
+const file = this.files[0];
+
+if(!file) return;
+
+if(wallpaperURL){
+URL.revokeObjectURL(wallpaperURL);
+}
+
+wallpaperURL = URL.createObjectURL(file);
+
+wallpaper.src = wallpaperURL;
+
+wallpaper.muted = true;
+
+wallpaper.loop = true;
+
+wallpaper.playsInline = true;
+
+wallpaper.onplaying = function(){
+
+document.body.classList.add("video-active");
+
+};
+
+wallpaper.play().catch(function(){
+
+alert("Press the Play button to start your wallpaper.");
+
+});
+
+});
+
+playPause.addEventListener("click", function(){
+
+if(!wallpaperURL){
+
+alert("Please select a video first.");
+
+return;
+
+}
+
+if(wallpaper.paused){
+
+wallpaper.play().catch(function(){
+
+alert("Please select a supported MP4 video.");
+
+});
+
+}else{
+
+wallpaper.pause();
+
+}
+
+});
+
+resetVideo.addEventListener("click", function(){
+
+wallpaper.pause();
+
+wallpaper.removeAttribute("src");
+
+wallpaper.load();
+
+document.body.classList.remove("video-active");
+
+if(wallpaperURL){
+
+URL.revokeObjectURL(wallpaperURL);
+
+wallpaperURL = null;
+
+}
+
+upload.value = "";
+
+});
+
+
+</html>
